@@ -1,0 +1,8 @@
+{
+  "name": "QuizMaster Pro",
+  "description": "A feature-rich interactive quiz platform with AI-powered explanations, real-time leaderboards, and a full administrative portal for quiz management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
